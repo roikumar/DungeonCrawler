@@ -1,4 +1,4 @@
-# Version 6 - Final Submission
+# Dungeon Crawler
 
 Part of the Dungeon Crawler project (CS-214, C++17 and SFML 3). See `Documentation/Project_Viva_Guide.md`, section I, for the whole development history.
 
